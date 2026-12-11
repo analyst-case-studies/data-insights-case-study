@@ -1,0 +1,89 @@
+customer_id,customer_type,state,home_dc_id
+50001,Retail pharmacy,PA,1
+50002,Clinic,NY,1
+50003,Hospital,CT,1
+50004,Long-term care,CT,1
+50005,Long-term care,PA,1
+50006,Long-term care,PA,1
+50007,Clinic,MA,1
+50008,Retail pharmacy,MA,1
+50009,Clinic,CT,1
+50010,Clinic,NY,1
+50011,Clinic,PA,1
+50012,Retail pharmacy,NY,1
+50013,Retail pharmacy,CT,1
+50014,Retail pharmacy,NJ,1
+50015,Long-term care,MA,1
+50016,Long-term care,PA,1
+50017,Long-term care,PA,1
+50018,Hospital,MA,1
+50019,Hospital,NY,1
+50020,Hospital,MA,1
+50021,Retail pharmacy,NY,1
+50022,Retail pharmacy,NJ,1
+50023,Hospital,AL,2
+50024,Hospital,AL,2
+50025,Long-term care,NC,2
+50026,Hospital,NC,2
+50027,Clinic,AL,2
+50028,Clinic,SC,2
+50029,Clinic,FL,2
+50030,Retail pharmacy,SC,2
+50031,Retail pharmacy,AL,2
+50032,Long-term care,AL,2
+50033,Retail pharmacy,SC,2
+50034,Clinic,FL,2
+50035,Clinic,AL,2
+50036,Retail pharmacy,SC,2
+50037,Retail pharmacy,FL,2
+50038,Retail pharmacy,FL,2
+50039,Retail pharmacy,GA,2
+50040,Retail pharmacy,GA,2
+50041,Hospital,NC,2
+50042,Retail pharmacy,GA,2
+50043,Hospital,SC,2
+50044,Retail pharmacy,NC,2
+50045,Retail pharmacy,CA,3
+50046,Retail pharmacy,NV,3
+50047,Retail pharmacy,WA,3
+50048,Hospital,AZ,3
+50049,Hospital,AZ,3
+50050,Retail pharmacy,AZ,3
+50051,Hospital,CA,3
+50052,Retail pharmacy,CA,3
+50053,Hospital,WA,3
+50054,Hospital,AZ,3
+50055,Long-term care,CA,3
+50056,Retail pharmacy,WA,3
+50057,Retail pharmacy,CA,3
+50058,Hospital,AZ,3
+50059,Hospital,AZ,3
+50060,Long-term care,WA,3
+50061,Hospital,WA,3
+50062,Retail pharmacy,NV,3
+50063,Retail pharmacy,CA,3
+50064,Retail pharmacy,WA,3
+50065,Retail pharmacy,OR,3
+50066,Retail pharmacy,NV,3
+50067,Retail pharmacy,OH,4
+50068,Retail pharmacy,IN,4
+50069,Retail pharmacy,KS,4
+50070,Clinic,MO,4
+50071,Clinic,OH,4
+50072,Hospital,IL,4
+50073,Long-term care,MO,4
+50074,Retail pharmacy,OH,4
+50075,Long-term care,MO,4
+50076,Clinic,MO,4
+50077,Retail pharmacy,KS,4
+50078,Clinic,OH,4
+50079,Hospital,MO,4
+50080,Retail pharmacy,KS,4
+50081,Clinic,KS,4
+50082,Retail pharmacy,MO,4
+50083,Clinic,OH,4
+50084,Hospital,MO,4
+50085,Hospital,IN,4
+50086,Hospital,IL,4
+50087,Clinic,OH,4
+50088,Retail pharmacy,IL,4

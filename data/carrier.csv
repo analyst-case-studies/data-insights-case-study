@@ -1,0 +1,6 @@
+carrier_id,carrier_name,mode
+1,Bluepost Parcel,Parcel
+2,Summit Freight,LTL
+3,Ridgeway Freight,LTL
+4,ColdPath Courier,Courier
+5,Network Fleet,Private fleet

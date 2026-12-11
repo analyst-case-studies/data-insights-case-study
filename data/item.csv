@@ -1,0 +1,41 @@
+item_id,item_name,therapeutic_class,is_controlled,is_cold_chain,unit_cost,unit_price
+1001,Atorvastatin 20mg,Cardiovascular,0,0,8.45,10.05
+1002,Lisinopril 10mg,Cardiovascular,0,0,20.67,23.4
+1003,Amlodipine 5mg,Cardiovascular,0,0,7.66,9.49
+1004,Metoprolol 25mg,Cardiovascular,0,0,22.39,26.44
+1005,Losartan 50mg,Cardiovascular,0,0,27.6,32.63
+1006,Metformin 500mg,Antidiabetic,0,0,23.48,26.92
+1007,Glipizide 5mg,Antidiabetic,0,0,23.41,27.53
+1008,Sitagliptin 100mg,Antidiabetic,0,0,10.42,12.2
+1009,Pioglitazone 15mg,Antidiabetic,0,0,7.31,8.32
+1010,Oxycodone 5mg,Pain,1,0,13.77,15.69
+1011,Hydrocodone 10mg,Pain,1,0,18.79,21.81
+1012,Tramadol 50mg,Pain,1,0,7.67,9.47
+1013,Gabapentin 300mg,Pain,0,0,26.28,29.48
+1014,Ibuprofen 800mg,Pain,0,0,22.44,24.93
+1015,Amoxicillin 500mg,Antibiotic,0,0,20.54,26.03
+1016,Azithromycin 250mg,Antibiotic,0,0,16.33,19.28
+1017,Cephalexin 500mg,Antibiotic,0,0,14.52,17.39
+1018,Doxycycline 100mg,Antibiotic,0,0,34.73,40.18
+1019,Ciprofloxacin 500mg,Antibiotic,0,0,22.33,28.52
+1020,Albuterol HFA,Respiratory,0,0,57.46,69.76
+1021,Fluticasone inhaler,Respiratory,0,0,41.03,49.56
+1022,Montelukast 10mg,Respiratory,0,0,51.23,61.0
+1023,Budesonide nebule,Respiratory,0,0,23.67,28.15
+1024,Tiotropium inhaler,Respiratory,0,0,61.78,72.51
+1025,Ondansetron 4mg,Oncology support,0,0,83.51,93.83
+1026,Dexamethasone 4mg,Oncology support,0,0,52.83,63.62
+1027,Filgrastim syringe,Oncology support,0,0,125.97,150.41
+1028,Prochlorperazine 10mg,Oncology support,0,0,76.22,97.34
+1029,Influenza vaccine PFS,Vaccine,0,1,76.3,95.92
+1030,Influenza vaccine HD,Vaccine,0,1,58.63,67.82
+1031,Shingles vaccine,Vaccine,0,1,159.96,201.89
+1032,Pneumococcal vaccine,Vaccine,0,1,133.47,159.57
+1033,Hepatitis B vaccine,Vaccine,0,1,110.74,137.14
+1034,Tdap vaccine,Vaccine,0,1,172.54,201.75
+1035,Insulin glargine pen,Insulin/biologic,0,1,226.43,270.74
+1036,Insulin lispro pen,Insulin/biologic,0,1,383.39,426.72
+1037,Adalimumab pen,Insulin/biologic,0,1,254.2,300.06
+1038,Etanercept syringe,Insulin/biologic,0,1,278.58,341.02
+1039,Semaglutide pen,Insulin/biologic,0,1,322.59,383.93
+1040,Insulin aspart vial,Insulin/biologic,0,1,246.37,278.03
