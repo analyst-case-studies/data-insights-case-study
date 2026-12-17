@@ -52,7 +52,7 @@ Work in your own repository (see "How to submit" below) and commit as you go. We
 
 `SUBMISSION_TEMPLATE.md` has a starting outline for each file.
 
-**Time.** Plan on about 4 hours of work. Please do not spend much more; we are not grading polish. You have 5 calendar days from when you receive this link. Your invitation gives the exact deadline.
+**Time.** Plan on about 4 hours of work. Please do not spend much more; we are not grading polish. Your invitation gives the deadline.
 
 ## How to submit
 
@@ -68,7 +68,7 @@ Please keep your repository private after the process ends, and do not publish y
 
 ## What happens next
 
-We will read your repository before a 20-minute review in which you walk us through your finding. Be ready to explain your choices and answer questions about any part of the work.
+We will read your repository before a review in which you walk us through your finding. Be ready to explain your choices and answer questions about any part of the work.
 
 ## Questions
 
